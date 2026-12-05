@@ -1,0 +1,30 @@
+Note: this repository does not contain xenonlua engine as it is closed source.
+
+
+XenonLua Engine.
+
+XenonLua engine is a game engine for the
+Xbox-360 platform, it compiles to .xex and .sxl
+scene files commonly called “Scene Xenon Lua” in a
+encrypted format to prevent source code leaks.
+
+
+XenonLua is a proprietary game engine for the Xbox-360
+written in C++ featuring a modified Lua environment named “X-Lua” or “XenonLua”
+
+XenonLua features as of 2026:
+Sky/skysim 3d skies and suns.
+Camera system, XenonLua has a camera system for runtime which can be controlled by the runtime xenon lua scripts.
+3D models: currently XenonLua supports fbx, glb and obj models. which kd displacement and opacity.
+Physics: not much is said however a video in 2026 by the official @XenonLua TikTok account posted a video showcasing a first person camera system with jumping working clearly.
+
+
+Platform: XenonLua builds to the Xbox-360, a file structure/ game by it may look like:
+Game
+^Game:/scenes
+Game:/scenes/scene.sxl
+XenonLua.xex
+
+
+
+This is the non-official official wiki since the creator hasn’t disclosed much.
